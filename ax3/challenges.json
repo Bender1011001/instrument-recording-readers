@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "id": "short-lead",
+      "group": "constructed",
+      "sha256": "8dee539548f6239cf93a46c14596ae79b0821d92e5b7ed7a221081e786fcf0a2",
+      "bytes": 3072
+    },
+    {
+      "id": "long-lead",
+      "group": "constructed",
+      "sha256": "40bb57e632775f2e82dcac5915fe67578a03984a8d55d104e293fbc840cb8874",
+      "bytes": 4608
+    },
+    {
+      "id": "mixed-interior",
+      "group": "constructed",
+      "sha256": "9f7163b9ac170bf8e5a2d4453a204b37d016cc936167a7b3f32170aa3a54d972",
+      "bytes": 3072
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.json text eol=lf
+*.timestamps.txt text eol=lf
+*.cwa binary

@@ -1,0 +1,35 @@
+{
+  "sealed_utc": "2026-11-28T10:14:26.054746+00:00",
+  "predictions": {
+    "scales-and-gaps": {
+      "raw_sha256": "b6886e8ffdca8daae6a0328854540a7250675f058da8a1c26e5127deabbb9470",
+      "gaps_in_ticks": [
+        49,
+        51,
+        75,
+        99,
+        100,
+        101,
+        125,
+        151,
+        -75
+      ],
+      "exports": {
+        "a": "0b3d744aaf8b68902275756c21daa71a201834772732baef91529ccf18daacda",
+        "b": "db558e82920c69bf97cfb9be8c000e01b2e3f4b86689f74095ccc0af227b49db"
+      }
+    },
+    "backward-clock": {
+      "raw_sha256": "fb4ee645441039cac4fed232de674c5bdb4491ea77a0db9412de4ab6bb2e919a",
+      "gaps_in_ticks": [
+        201,
+        -200,
+        75
+      ],
+      "exports": {
+        "a": "0ce6f59f079a2a35c873ab67f0ad3c14f00f56d3f6966234beb2d61ecbc2dc97",
+        "b": "f1299a09c3e4334b5313a056abeb4e3095e5dc4135854cc1639b3f0b5575a5d9"
+      }
+    }
+  }
+}

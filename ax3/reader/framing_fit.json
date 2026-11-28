@@ -1,0 +1,118 @@
+{
+  "file_size_gcd": 512,
+  "size_difference_gcd": 512,
+  "candidates_tested": {
+    "fixed_grids": 129,
+    "length_fields": 1105,
+    "chains_tiling_first": 1
+  },
+  "matching_models": [
+    {
+      "geometry": {
+        "type": "fixed",
+        "start": 1024,
+        "width": 512
+      },
+      "count_fields": [
+        [
+          28,
+          "B"
+        ],
+        [
+          28,
+          "<H"
+        ]
+      ]
+    },
+    {
+      "geometry": {
+        "type": "length",
+        "offset": 2,
+        "format": "<H",
+        "adjustment": 4,
+        "leading_records": 1
+      },
+      "count_fields": [
+        [
+          28,
+          "B"
+        ],
+        [
+          28,
+          "<H"
+        ]
+      ]
+    }
+  ],
+  "sequence_fields": [
+    [
+      10,
+      "<H"
+    ],
+    [
+      10,
+      "<I"
+    ]
+  ],
+  "start_signatures": {
+    "4158fc01": 14899
+  },
+  "frame_sizes": {
+    "512": 14899
+  },
+  "count_range": [
+    8,
+    120
+  ],
+  "checksum_zero": {
+    "<H": 14899,
+    ">H": 0
+  },
+  "examples": [
+    {
+      "file": "sample-01.bin",
+      "frames": 5,
+      "rows": 361
+    },
+    {
+      "file": "sample-02.bin",
+      "frames": 7,
+      "rows": 495
+    },
+    {
+      "file": "sample-03.bin",
+      "frames": 13,
+      "rows": 977
+    },
+    {
+      "file": "sample-04.bin",
+      "frames": 11,
+      "rows": 810
+    },
+    {
+      "file": "sample-05.bin",
+      "frames": 2010,
+      "rows": 241200
+    },
+    {
+      "file": "sample-06.bin",
+      "frames": 1653,
+      "rows": 198360
+    },
+    {
+      "file": "sample-07.bin",
+      "frames": 5200,
+      "rows": 321902
+    },
+    {
+      "file": "sample-08.bin",
+      "frames": 4200,
+      "rows": 475434
+    },
+    {
+      "file": "sample-09.bin",
+      "frames": 1800,
+      "rows": 78394
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "reference": "Open Movement cwa-convert for Windows",
+  "reference_source_commit": "bd451a4cd608d67a7ba5bbb3bb9389ec27d14c08",
+  "reference_executable_sha256": "88ce021a699d591cbafc1d1211399cb0e9543eb2a6843c4d07707ee374f3c7d5",
+  "refined_predictor_sha256": "efafde45226adead4eda1e4904c2c36744b17b8a9a21fdfee320a1f341bf948c",
+  "prior_recording_comparisons": {
+    "initial_predictor_first_six_held_out": {
+      "recordings": 6,
+      "reference_rows": 2206920,
+      "equal_strings": 2206870,
+      "one_millisecond_early": 50
+    },
+    "refined_predictor_six_new_held_out": {
+      "recordings": 6,
+      "reference_rows": 1419000,
+      "equal_strings": 1419000
+    },
+    "refined_predictor_retrospective_first_six": {
+      "recordings": 6,
+      "reference_rows": 2206920,
+      "equal_strings": 2206920
+    }
+  },
+  "generated_fixture": {
+    "bytes": 2048,
+    "ax_packets": 2,
+    "timestamp_rows": 94,
+    "equal_native_strings": 94,
+    "line_66": "2015-08-31 23:55:60.000",
+    "cwa_sha256": "4d1652ed8a0cabec5ffbe46a2b84d3b165d02c75e074f918c41dd1fb8212dd48",
+    "reference_timestamp_sha256": "255651573f186053d026a86dff8fe1621d423dd0039e2ef4208cd6bd921a3d3b"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "single_sector_native_rows": [
+    80,
+    80,
+    80,
+    80,
+    41
+  ],
+  "tagged_rows": [
+    80,
+    80,
+    80,
+    80,
+    41
+  ],
+  "planted_changed_cells": {
+    "Time": 1,
+    "Ax": 0,
+    "Ay": 0,
+    "Az": 1,
+    "LightADC": 0,
+    "TemperatureADC": 0,
+    "BatteryADC": 0
+  },
+  "planted_frame_score": {
+    "native_frames": 5,
+    "predicted_frames": 5,
+    "matched_offsets": 4,
+    "exact_ordered_records": 3,
+    "missing_offsets": 1,
+    "extra_offsets": 1,
+    "duplicate_offsets": 0,
+    "per_field_mismatches_on_shared_offsets": {
+      "byte_length": 0,
+      "first_row": 0,
+      "row_count": 1
+    },
+    "native_rows": 361,
+    "all_exact": false,
+    "first_difference": {
+      "predicted": {
+        "byte_offset": 1537,
+        "byte_length": 512,
+        "first_row": 80,
+        "row_count": 80
+      },
+      "native": {
+        "byte_offset": 1536,
+        "byte_length": 512,
+        "first_row": 80,
+        "row_count": 80
+      }
+    }
+  }
+}

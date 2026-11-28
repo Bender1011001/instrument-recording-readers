@@ -1,0 +1,1256 @@
+{
+  "native_started_utc": "2026-11-28T10:06:51.815379+00:00",
+  "forecast_seal_sha256": "918c9026310e4faaa1817c174415cdc7a58c6bc61936dd3e34ed94d17438da53",
+  "oracle_sha256": "88ce021a699d591cbafc1d1211399cb0e9543eb2a6843c4d07707ee374f3c7d5",
+  "files": {
+    "P2-21704": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 1970,
+        "predicted_frames": 1970,
+        "matched_offsets": 1970,
+        "exact_ordered_records": 1970,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 236400,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 236400,
+        "predicted_rows": 236400,
+        "exact_rows": 236400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 236400,
+          "Ax": 236400,
+          "Ay": 236400,
+          "Az": 236400,
+          "LightADC": 236400,
+          "TemperatureADC": 236400,
+          "BatteryADC": 236400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "8fb85b5891eae710b0cbaf56693ceaf809d483d316a744fd23e556afc0f2a6ec",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 236400,
+        "predicted_rows": 236400,
+        "exact_rows": 236400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 236400,
+          "Ax": 236400,
+          "Ay": 236400,
+          "Az": 236400,
+          "LightADC": 236400,
+          "TemperatureADC": 236400,
+          "BatteryADC": 236400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "0e4803d75e26c4aa3963af320879cd68a7f8f4ddad8998e5cce4a0c61a212337",
+        "all_exact": true
+      }
+    },
+    "P3-32784": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 1630,
+        "predicted_frames": 1630,
+        "matched_offsets": 1630,
+        "exact_ordered_records": 1630,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 195600,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 195600,
+        "predicted_rows": 195600,
+        "exact_rows": 195600,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 195600,
+          "Ax": 195600,
+          "Ay": 195600,
+          "Az": 195600,
+          "LightADC": 195600,
+          "TemperatureADC": 195600,
+          "BatteryADC": 195600
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "0a7d318b8e0e6ca440977c377f8f055d22c243ae5e592e6de7a92fca434f3a20",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 195600,
+        "predicted_rows": 195600,
+        "exact_rows": 195600,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 195600,
+          "Ax": 195600,
+          "Ay": 195600,
+          "Az": 195600,
+          "LightADC": 195600,
+          "TemperatureADC": 195600,
+          "BatteryADC": 195600
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "a48d168618aae34386d08b391df890fd534a3c17cdda7b67a13669ba1813d2b0",
+        "all_exact": true
+      }
+    },
+    "P4-31447": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 2139,
+        "predicted_frames": 2139,
+        "matched_offsets": 2139,
+        "exact_ordered_records": 2139,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 256680,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 256680,
+        "predicted_rows": 256680,
+        "exact_rows": 256680,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 256680,
+          "Ax": 256680,
+          "Ay": 256680,
+          "Az": 256680,
+          "LightADC": 256680,
+          "TemperatureADC": 256680,
+          "BatteryADC": 256680
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "5c47061c88e8d04f933617047d89ef9744ebe77ec5aed974dd4864d5baee4c39",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 256680,
+        "predicted_rows": 256680,
+        "exact_rows": 256680,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 256680,
+          "Ax": 256680,
+          "Ay": 256680,
+          "Az": 256680,
+          "LightADC": 256680,
+          "TemperatureADC": 256680,
+          "BatteryADC": 256680
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "6feb2aa64cf6c8366884070c2b862e9813ecb9d62bfb818656622cda28ef7c02",
+        "all_exact": true
+      }
+    },
+    "P5-32973": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 1919,
+        "predicted_frames": 1919,
+        "matched_offsets": 1919,
+        "exact_ordered_records": 1919,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 230280,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 230280,
+        "predicted_rows": 230280,
+        "exact_rows": 230280,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 230280,
+          "Ax": 230280,
+          "Ay": 230280,
+          "Az": 230280,
+          "LightADC": 230280,
+          "TemperatureADC": 230280,
+          "BatteryADC": 230280
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "902f4925be7fa4c9b0638debde32bfc90322bba10a8ffcbeb1c060116d0f7bac",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 230280,
+        "predicted_rows": 230280,
+        "exact_rows": 230280,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 230280,
+          "Ax": 230280,
+          "Ay": 230280,
+          "Az": 230280,
+          "LightADC": 230280,
+          "TemperatureADC": 230280,
+          "BatteryADC": 230280
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "4e9261a0477e64ea7c804292dc87ad88f846273a7f4efc12270f55c241b675f4",
+        "all_exact": true
+      }
+    },
+    "P6-32798": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 2008,
+        "predicted_frames": 2008,
+        "matched_offsets": 2008,
+        "exact_ordered_records": 2008,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 240960,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 240960,
+        "predicted_rows": 240960,
+        "exact_rows": 240960,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 240960,
+          "Ax": 240960,
+          "Ay": 240960,
+          "Az": 240960,
+          "LightADC": 240960,
+          "TemperatureADC": 240960,
+          "BatteryADC": 240960
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "706aaede0aeabe512547009087ec142fb35765e4030778451b635c87af98e221",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 240960,
+        "predicted_rows": 240960,
+        "exact_rows": 240960,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 240960,
+          "Ax": 240960,
+          "Ay": 240960,
+          "Az": 240960,
+          "LightADC": 240960,
+          "TemperatureADC": 240960,
+          "BatteryADC": 240960
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "5d2fb886730bec69c863f9ca112165863e96ccad0a083af26a4084f02d05e543",
+        "all_exact": true
+      }
+    },
+    "P7-21629": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 2945,
+        "predicted_frames": 2945,
+        "matched_offsets": 2945,
+        "exact_ordered_records": 2945,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 353400,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 353400,
+        "predicted_rows": 353400,
+        "exact_rows": 353400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 353400,
+          "Ax": 353400,
+          "Ay": 353400,
+          "Az": 353400,
+          "LightADC": 353400,
+          "TemperatureADC": 353400,
+          "BatteryADC": 353400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "843629e4c0ec4e552b0bc7f58dd225d8394571d18ef47a0abd418442c69d2847",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 353400,
+        "predicted_rows": 353400,
+        "exact_rows": 353400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 353400,
+          "Ax": 353400,
+          "Ay": 353400,
+          "Az": 353400,
+          "LightADC": 353400,
+          "TemperatureADC": 353400,
+          "BatteryADC": 353400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "4002ce6a1342ec798fe4085ddf56611e2bd20e9303f4f146067f6044b9d35b58",
+        "all_exact": true
+      }
+    },
+    "P8-32610": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 1815,
+        "predicted_frames": 1815,
+        "matched_offsets": 1815,
+        "exact_ordered_records": 1815,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 217800,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 217800,
+        "predicted_rows": 217800,
+        "exact_rows": 217800,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 217800,
+          "Ax": 217800,
+          "Ay": 217800,
+          "Az": 217800,
+          "LightADC": 217800,
+          "TemperatureADC": 217800,
+          "BatteryADC": 217800
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "7bbdc8c9a214975968c419a2fbc59271a243e52ffad089f26d566c2f2dd7760a",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 217800,
+        "predicted_rows": 217800,
+        "exact_rows": 217800,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 217800,
+          "Ax": 217800,
+          "Ay": 217800,
+          "Az": 217800,
+          "LightADC": 217800,
+          "TemperatureADC": 217800,
+          "BatteryADC": 217800
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "36666a8cf1f246139c94b9341f3d3a694f52b17c3817fa62583e9bb861027de5",
+        "all_exact": true
+      }
+    },
+    "P11-32816": {
+      "group": "Manchester",
+      "frames": {
+        "native_frames": 2876,
+        "predicted_frames": 2876,
+        "matched_offsets": 2876,
+        "exact_ordered_records": 2876,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 345120,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 345120,
+        "predicted_rows": 345120,
+        "exact_rows": 345120,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 345120,
+          "Ax": 345120,
+          "Ay": 345120,
+          "Az": 345120,
+          "LightADC": 345120,
+          "TemperatureADC": 345120,
+          "BatteryADC": 345120
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "8b98e6dc21e662ae9917aac9d9e3976aae845aeb44ab3d022663542410f12080",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 345120,
+        "predicted_rows": 345120,
+        "exact_rows": 345120,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 345120,
+          "Ax": 345120,
+          "Ay": 345120,
+          "Az": 345120,
+          "LightADC": 345120,
+          "TemperatureADC": 345120,
+          "BatteryADC": 345120
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "a53309d1995d85a8c9ab3d841482566a8a84867ea58969a0dfc93e772ba2c882",
+        "all_exact": true
+      }
+    },
+    "Oxford-small": {
+      "group": "Oxford distributed sample",
+      "frames": {
+        "native_frames": 8515,
+        "predicted_frames": 8515,
+        "matched_offsets": 8515,
+        "exact_ordered_records": 8515,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 1021800,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 1021800,
+        "predicted_rows": 1021800,
+        "exact_rows": 1021800,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 1021800,
+          "Ax": 1021800,
+          "Ay": 1021800,
+          "Az": 1021800,
+          "LightADC": 1021800,
+          "TemperatureADC": 1021800,
+          "BatteryADC": 1021800
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "73ee83a53fb3d4dfd6e137f0c0fef6648a32e92ccb74d8072b3b469772186dbc",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 1021800,
+        "predicted_rows": 1021800,
+        "exact_rows": 1021800,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 1021800,
+          "Ax": 1021800,
+          "Ay": 1021800,
+          "Az": 1021800,
+          "LightADC": 1021800,
+          "TemperatureADC": 1021800,
+          "BatteryADC": 1021800
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "ce247570da6c98904ca3c9e090f93ab5c33fab144bbc3f20936c5018b5698166",
+        "all_exact": true
+      }
+    },
+    "Oxford-start": {
+      "group": "Oxford windows",
+      "frames": {
+        "native_frames": 500,
+        "predicted_frames": 500,
+        "matched_offsets": 500,
+        "exact_ordered_records": 500,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 60000,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "dcac9b6cb7abd4762bf49893a4a348afd680785dce1573893ccf14a951eae8a8",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "4ca88f8e843f83478455d5e8019a1754c21155f3eca81e5f36caec0f172ead10",
+        "all_exact": true
+      }
+    },
+    "Oxford-middle": {
+      "group": "Oxford windows",
+      "frames": {
+        "native_frames": 500,
+        "predicted_frames": 500,
+        "matched_offsets": 500,
+        "exact_ordered_records": 500,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 60000,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "acaff3ca28800005a9febb73240b008d7e84b484e8f9ad2d7a7c706804ec84e2",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "9c32ae70b06e82e76b6ebce2238a362d9beef43409b1d2b152ec0d832f86c152",
+        "all_exact": true
+      }
+    },
+    "Oxford-end": {
+      "group": "Oxford windows",
+      "frames": {
+        "native_frames": 500,
+        "predicted_frames": 500,
+        "matched_offsets": 500,
+        "exact_ordered_records": 500,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 60000,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "ad8f730f538270a249ffb45ce3c80f7d304f55f425e4ac2d23a0b0da0998c00d",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 60000,
+        "predicted_rows": 60000,
+        "exact_rows": 60000,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 60000,
+          "Ax": 60000,
+          "Ay": 60000,
+          "Az": 60000,
+          "LightADC": 60000,
+          "TemperatureADC": 60000,
+          "BatteryADC": 60000
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "a8441ab6f9d558b4f79a277d17fe864ae7e44d286b9ffcb53c802fb1ca0ae06c",
+        "all_exact": true
+      }
+    },
+    "GGIR-sample": {
+      "group": "GGIR distributed sample",
+      "frames": {
+        "native_frames": 145,
+        "predicted_frames": 145,
+        "matched_offsets": 145,
+        "exact_ordered_records": 145,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 17400,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 17400,
+        "predicted_rows": 17400,
+        "exact_rows": 17400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 17400,
+          "Ax": 17400,
+          "Ay": 17400,
+          "Az": 17400,
+          "LightADC": 17400,
+          "TemperatureADC": 17400,
+          "BatteryADC": 17400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "58b9be7d43def89f26d7cfd4c3378622c8d023609a9c340809d9322d0073e584",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 17400,
+        "predicted_rows": 17400,
+        "exact_rows": 17400,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 17400,
+          "Ax": 17400,
+          "Ay": 17400,
+          "Az": 17400,
+          "LightADC": 17400,
+          "TemperatureADC": 17400,
+          "BatteryADC": 17400
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "9c1f7ce919d279bc6f1d461fa4a47272772647d9262c614947a70a157741f035",
+        "all_exact": true
+      }
+    },
+    "short-lead": {
+      "group": "constructed",
+      "frames": {
+        "native_frames": 5,
+        "predicted_frames": 5,
+        "matched_offsets": 5,
+        "exact_ordered_records": 5,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 361,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "26451fb582a53456291183e96614c22c2db244f0532cffa3e1a44839c56e3775",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "d34299136dc6d8bd3ba413c9c4b240e7185bed97c1609832fe3db4f2ad6d1366",
+        "all_exact": true
+      }
+    },
+    "long-lead": {
+      "group": "constructed",
+      "frames": {
+        "native_frames": 5,
+        "predicted_frames": 5,
+        "matched_offsets": 5,
+        "exact_ordered_records": 5,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 361,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "26451fb582a53456291183e96614c22c2db244f0532cffa3e1a44839c56e3775",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "d34299136dc6d8bd3ba413c9c4b240e7185bed97c1609832fe3db4f2ad6d1366",
+        "all_exact": true
+      }
+    },
+    "mixed-interior": {
+      "group": "constructed",
+      "frames": {
+        "native_frames": 4,
+        "predicted_frames": 4,
+        "matched_offsets": 4,
+        "exact_ordered_records": 4,
+        "missing_offsets": 0,
+        "extra_offsets": 0,
+        "duplicate_offsets": 0,
+        "per_field_mismatches_on_shared_offsets": {
+          "byte_length": 0,
+          "first_row": 0,
+          "row_count": 0
+        },
+        "native_rows": 361,
+        "all_exact": true,
+        "first_difference": null
+      },
+      "a": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "58eb3fe75c2f026133d851b915b9c4def305026d31e1c058057ad1f6a3b3d60c",
+        "all_exact": true
+      },
+      "b": {
+        "native_rows": 361,
+        "predicted_rows": 361,
+        "exact_rows": 361,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 361,
+          "Ax": 361,
+          "Ay": 361,
+          "Az": 361,
+          "LightADC": 361,
+          "TemperatureADC": 361,
+          "BatteryADC": 361
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "9e3d5e9b784765cccafbc4a5cb61b173770d2dab063962b8e2085e4bb4d0df40",
+        "all_exact": true
+      }
+    }
+  },
+  "finished_utc": "2026-11-28T10:07:20.180328+00:00"
+}

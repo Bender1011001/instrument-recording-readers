@@ -1,0 +1,64 @@
+{
+  "locked_utc": "2026-11-28T05:42:57.674307+00:00",
+  "selection": "Entire public small file, three published raw-device windows from one source trace, and the intact GGIR test file. The two small-file publishers do not establish whether their distributed files are complete wear sessions. No reference exports consulted.",
+  "files": [
+    {
+      "id": "Oxford-small",
+      "group": "Oxford distributed sample",
+      "url": "https://wearables-files.ndph.ox.ac.uk/files/data/samples/ax3/tiny-sample.cwa.gz",
+      "source": "https://github.com/OxWearables/actipy/blob/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/install-dev.sh",
+      "gzip": true,
+      "transport_sha256": "b49ace733e10b606c9957b67098fbb7628061276f519ee83a8e13a0e2e9b9405",
+      "sha256": "9390f487bc2bc7b45eb28b06b653e724b1e0d3ca99e67fc22a18b320ab38e7f9",
+      "bytes": 4360704
+    },
+    {
+      "id": "Oxford-start",
+      "group": "Oxford windows",
+      "repo": "OxWearables/actipy",
+      "rev": "4eb2bea4dfad5c261cf6cb3a8a22459018f55475",
+      "path": "tests/data/parser-fixtures/axivity-ax3.cwa",
+      "source": "https://github.com/OxWearables/actipy/blob/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/README.md",
+      "url": "https://raw.githubusercontent.com/OxWearables/actipy/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/axivity-ax3.cwa",
+      "transport_sha256": "aa2720cccca615a001f45c33be91e4aec26b3ef08402927a82392666080df267",
+      "sha256": "aa2720cccca615a001f45c33be91e4aec26b3ef08402927a82392666080df267",
+      "bytes": 257024
+    },
+    {
+      "id": "Oxford-middle",
+      "group": "Oxford windows",
+      "repo": "OxWearables/actipy",
+      "rev": "4eb2bea4dfad5c261cf6cb3a8a22459018f55475",
+      "path": "tests/data/parser-fixtures/axivity-ax3-middle.cwa",
+      "source": "https://github.com/OxWearables/actipy/blob/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/README.md",
+      "url": "https://raw.githubusercontent.com/OxWearables/actipy/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/axivity-ax3-middle.cwa",
+      "transport_sha256": "724460a9bd7de5163cc5cdb12dbf9b43f4f176780ac6e676cd946656952302f9",
+      "sha256": "724460a9bd7de5163cc5cdb12dbf9b43f4f176780ac6e676cd946656952302f9",
+      "bytes": 257024
+    },
+    {
+      "id": "Oxford-end",
+      "group": "Oxford windows",
+      "repo": "OxWearables/actipy",
+      "rev": "4eb2bea4dfad5c261cf6cb3a8a22459018f55475",
+      "path": "tests/data/parser-fixtures/axivity-ax3-end.cwa",
+      "source": "https://github.com/OxWearables/actipy/blob/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/README.md",
+      "url": "https://raw.githubusercontent.com/OxWearables/actipy/4eb2bea4dfad5c261cf6cb3a8a22459018f55475/tests/data/parser-fixtures/axivity-ax3-end.cwa",
+      "transport_sha256": "a02d9adb58f2e056ffd89768253f951d30d4168674e65c2c9c4e5fded2bb5065",
+      "sha256": "a02d9adb58f2e056ffd89768253f951d30d4168674e65c2c9c4e5fded2bb5065",
+      "bytes": 257024
+    },
+    {
+      "id": "GGIR-sample",
+      "group": "GGIR distributed sample",
+      "repo": "wadpac/GGIRread",
+      "rev": "84cf1b1a0adb48bcf0e42e14d0ea6d58c6492778",
+      "path": "inst/testfiles/ax3_testfile.cwa",
+      "source": "https://github.com/wadpac/GGIRread/tree/84cf1b1a0adb48bcf0e42e14d0ea6d58c6492778/inst/testfiles",
+      "url": "https://raw.githubusercontent.com/wadpac/GGIRread/84cf1b1a0adb48bcf0e42e14d0ea6d58c6492778/inst/testfiles/ax3_testfile.cwa",
+      "transport_sha256": "602c8169484fa6e8b03cd5d307b2d48ddf361718121281cf8aa6b9fbc1ff158a",
+      "sha256": "602c8169484fa6e8b03cd5d307b2d48ddf361718121281cf8aa6b9fbc1ff158a",
+      "bytes": 75264
+    }
+  ]
+}

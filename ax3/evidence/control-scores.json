@@ -1,0 +1,161 @@
+{
+  "native_started_utc": "2026-11-28T10:14:26.055227+00:00",
+  "files": {
+    "scales-and-gaps": {
+      "a": {
+        "native_rows": 160,
+        "predicted_rows": 160,
+        "exact_rows": 160,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 160,
+          "Ax": 160,
+          "Ay": 160,
+          "Az": 160,
+          "LightADC": 160,
+          "TemperatureADC": 160,
+          "BatteryADC": 160
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "3cd206b4ada9533337db803dfe835ffc60483884d10447ce33578326148d7771",
+        "all_exact": true,
+        "native_sha256": "0b3d744aaf8b68902275756c21daa71a201834772732baef91529ccf18daacda"
+      },
+      "b": {
+        "native_rows": 160,
+        "predicted_rows": 160,
+        "exact_rows": 160,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 160,
+          "Ax": 160,
+          "Ay": 160,
+          "Az": 160,
+          "LightADC": 160,
+          "TemperatureADC": 160,
+          "BatteryADC": 160
+        },
+        "unequal_by_column": {
+          "Time": 0,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [],
+        "canonical_native_sha256": "df984606d7d9716463fc3a38dc58148b9ac591d4c44cc2dcdd814f1ac8137436",
+        "all_exact": true,
+        "native_sha256": "db558e82920c69bf97cfb9be8c000e01b2e3f4b86689f74095ccc0af227b49db"
+      }
+    },
+    "backward-clock": {
+      "a": {
+        "native_rows": 64,
+        "predicted_rows": 64,
+        "exact_rows": 48,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 48,
+          "Ax": 64,
+          "Ay": 64,
+          "Az": 64,
+          "LightADC": 64,
+          "TemperatureADC": 64,
+          "BatteryADC": 64
+        },
+        "unequal_by_column": {
+          "Time": 16,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [
+          {
+            "row": 33,
+            "predicted": "2023-08-03 12:00:00.329,0.042969,-0.050781,0.066406,0,0,0",
+            "native": "2023-08-03 12:00:02.330,0.042969,-0.050781,0.066406,0,0,0"
+          },
+          {
+            "row": 34,
+            "predicted": "2023-08-03 12:00:00.339,0.085938,-0.101563,0.132813,0,0,0",
+            "native": "2023-08-03 12:00:02.215,0.085938,-0.101563,0.132813,0,0,0"
+          },
+          {
+            "row": 35,
+            "predicted": "2023-08-03 12:00:00.349,0.171875,-0.203125,0.265625,0,0,0",
+            "native": "2023-08-03 12:00:02.100,0.171875,-0.203125,0.265625,0,0,0"
+          }
+        ],
+        "canonical_native_sha256": "2213123471631c0ddb5e804aa8a6c7bea657f51dad1bafe5b7acd162e5c4e026",
+        "all_exact": false,
+        "native_sha256": "924355dc198abff666fb44cb99525f2ce1a7b63c3a11e5173a9ad33a1857ba78"
+      },
+      "b": {
+        "native_rows": 64,
+        "predicted_rows": 64,
+        "exact_rows": 48,
+        "missing": 0,
+        "extra": 0,
+        "malformed_predicted_rows": 0,
+        "exact_by_column": {
+          "Time": 48,
+          "Ax": 64,
+          "Ay": 64,
+          "Az": 64,
+          "LightADC": 64,
+          "TemperatureADC": 64,
+          "BatteryADC": 64
+        },
+        "unequal_by_column": {
+          "Time": 16,
+          "Ax": 0,
+          "Ay": 0,
+          "Az": 0,
+          "LightADC": 0,
+          "TemperatureADC": 0,
+          "BatteryADC": 0
+        },
+        "examples": [
+          {
+            "row": 33,
+            "predicted": "2023-08-03 12:00:00.329,11,-13,17,0,0,0",
+            "native": "2023-08-03 12:00:02.330,11,-13,17,0,0,0"
+          },
+          {
+            "row": 34,
+            "predicted": "2023-08-03 12:00:00.339,22,-26,34,0,0,0",
+            "native": "2023-08-03 12:00:02.215,22,-26,34,0,0,0"
+          },
+          {
+            "row": 35,
+            "predicted": "2023-08-03 12:00:00.349,44,-52,68,0,0,0",
+            "native": "2023-08-03 12:00:02.100,44,-52,68,0,0,0"
+          }
+        ],
+        "canonical_native_sha256": "6f8ddf7a73820cadda61487d4f1a944c702aaf8cda5fd93f203532f5d4241398",
+        "all_exact": false,
+        "native_sha256": "330bc91091195fa9d6f4a7f380f385d0b7a4d4c8d2720088c4147296acd8bac4"
+      }
+    }
+  }
+}

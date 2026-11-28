@@ -1,0 +1,148 @@
+{
+  "bdf": {
+    "signature": "ff42494f53454d49",
+    "width": 3,
+    "endian": "little",
+    "signed": true,
+    "layout": "records_by_channel",
+    "base": 256,
+    "channel_bytes": 256,
+    "scalars": {
+      "slots": [
+        252,
+        4
+      ],
+      "header": [
+        184,
+        8
+      ],
+      "records": [
+        236,
+        8
+      ],
+      "duration": [
+        244,
+        8
+      ]
+    },
+    "columns": {
+      "label": [
+        0,
+        16
+      ],
+      "unit": [
+        96,
+        8
+      ],
+      "pmin": [
+        104,
+        8
+      ],
+      "pmax": [
+        112,
+        8
+      ],
+      "dmin": [
+        120,
+        8
+      ],
+      "dmax": [
+        128,
+        8
+      ],
+      "count": [
+        216,
+        8
+      ]
+    },
+    "date": [
+      168,
+      "%d.%m.%y"
+    ],
+    "time": [
+      176,
+      "%H.%M.%S"
+    ],
+    "pivot": 85,
+    "continuous": [
+      192,
+      "BDF+C"
+    ],
+    "annotation_labels": [
+      "BDF Annotations"
+    ]
+  },
+  "edf": {
+    "signature": "3020202020202020",
+    "width": 2,
+    "endian": "little",
+    "signed": true,
+    "layout": "records_by_channel",
+    "base": 256,
+    "channel_bytes": 256,
+    "scalars": {
+      "slots": [
+        252,
+        4
+      ],
+      "header": [
+        184,
+        8
+      ],
+      "records": [
+        236,
+        8
+      ],
+      "duration": [
+        244,
+        8
+      ]
+    },
+    "columns": {
+      "label": [
+        0,
+        16
+      ],
+      "unit": [
+        96,
+        8
+      ],
+      "pmin": [
+        104,
+        8
+      ],
+      "pmax": [
+        112,
+        8
+      ],
+      "dmin": [
+        120,
+        8
+      ],
+      "dmax": [
+        128,
+        8
+      ],
+      "count": [
+        216,
+        8
+      ]
+    },
+    "date": [
+      168,
+      "%d.%m.%y"
+    ],
+    "time": [
+      176,
+      "%H.%M.%S"
+    ],
+    "pivot": 85,
+    "continuous": [
+      192,
+      "EDF+C"
+    ],
+    "annotation_labels": [
+      "EDF Annotations"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+* text=auto eol=lf whitespace=trailing-space,cr-at-eol
+*.bin binary
+*.bdf binary
+*.cwa binary
+*.zip binary
+*.gz binary
+# Preserve original bytes of the frozen programs and their evidence.
+ax3/reader/* -text
+ax3/trial.py -text
+ax3/native_frames.py -text
+ax3/prepare_examples.py -text
+ax3/PROTOCOL.md -text
+ax3/evidence/*.json -text
+ax3/teaching.json -text
+ax3/selection.json -text
+ax3/external.json -text
+ax3/challenges.json -text

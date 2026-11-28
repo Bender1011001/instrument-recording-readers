@@ -1,0 +1,482 @@
+{
+  "sparse_models": [
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<0.5",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "carry-seconds-60"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "row-fraction",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1.5",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "positive<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 0,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "divide-first",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 1,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<2",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 35,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "always",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 105,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 166,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds"
+      },
+      "mismatches": 190,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds"
+      },
+      "mismatches": 358,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 1384,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds"
+      },
+      "mismatches": 1575,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 1687,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 1688,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds"
+      },
+      "mismatches": 1893,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds"
+      },
+      "mismatches": 1894,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<0.1",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 5185,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "double-fraction"
+      },
+      "mismatches": 15145,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "double-fraction"
+      },
+      "mismatches": 15300,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "epoch-product"
+      },
+      "mismatches": 15495,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "epoch-product"
+      },
+      "mismatches": 15602,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "epoch-product"
+      },
+      "mismatches": 16115,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "double-fraction"
+      },
+      "mismatches": 16370,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "epoch-product"
+      },
+      "mismatches": 16419,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "epoch-product"
+      },
+      "mismatches": 16421,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "double-fraction"
+      },
+      "mismatches": 17118,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "double-fraction"
+      },
+      "mismatches": 17119,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "nearest"
+      },
+      "mismatches": 36162,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "single",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "nearest"
+      },
+      "mismatches": 36163,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "nearest"
+      },
+      "mismatches": 36164,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "double-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "nearest"
+      },
+      "mismatches": 36170,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single-direct-end",
+        "join": "abs<1",
+        "interpolation": "multiply-divide",
+        "spelling": "nearest"
+      },
+      "mismatches": 36170,
+      "points": 74495
+    },
+    {
+      "model": {
+        "anchor": "normalized-single",
+        "join": "never",
+        "interpolation": "multiply-divide",
+        "spelling": "single-seconds-and-millis"
+      },
+      "mismatches": 52539,
+      "points": 74495
+    }
+  ],
+  "boundaries": {
+    "discriminating_joined": 11578,
+    "signed_joined_gap_range_s": [
+      -0.46000003814697266,
+      0.38000011444091797
+    ],
+    "discriminating_reset": 21,
+    "signed_reset_gap_range_s": [
+      1.8899998664855957,
+      2.3600001335144043
+    ],
+    "indistinguishable_first_rows": 3291,
+    "neither_explains_first_row": 0,
+    "first_two_rows_modal_differences_ms": {
+      "0x48": [
+        [
+          40,
+          62
+        ],
+        [
+          39,
+          43
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          42,
+          22
+        ]
+      ],
+      "0x49": [
+        [
+          20,
+          108
+        ],
+        [
+          21,
+          47
+        ],
+        [
+          19,
+          37
+        ],
+        [
+          22,
+          19
+        ]
+      ],
+      "0x4a": [
+        [
+          10,
+          5747
+        ],
+        [
+          9,
+          3539
+        ],
+        [
+          11,
+          3293
+        ],
+        [
+          8,
+          386
+        ]
+      ],
+      "0x4b": [
+        [
+          5,
+          120
+        ],
+        [
+          6,
+          75
+        ],
+        [
+          4,
+          70
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "0x4c": [
+        [
+          3,
+          155
+        ],
+        [
+          2,
+          142
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "0x4d": [
+        [
+          1,
+          172
+        ],
+        [
+          2,
+          105
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          -1,
+          2
+        ]
+      ]
+    }
+  },
+  "selected_full": {
+    "mismatches": 0,
+    "points": 1317933
+  }
+}

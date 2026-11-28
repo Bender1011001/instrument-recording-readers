@@ -1,0 +1,8 @@
+{
+  "received_utc": "2026-11-28T10:06:23.108417+00:00",
+  "runtime": {
+    "read_instrument.py": "3c2863ed7df31e6bb273b6cf907acea4f25f41bcb5a22f17d50b73f1763ef3fb"
+  },
+  "teaching_files": 9,
+  "access": "Fresh agent, restricted by instruction to anonymous raw files and two example exports per file on a shared machine. No additional teacher queries or held-out feedback before freeze."
+}

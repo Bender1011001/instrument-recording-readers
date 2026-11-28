@@ -1,0 +1,130 @@
+{
+  "probes": {
+    "0x32": 612,
+    "0x30": 580
+  },
+  "layouts_per_group_tested": 118560,
+  "fitted_layouts": {
+    "50": [
+      {
+        "family": "three-words",
+        "offset": 30,
+        "stride": 6,
+        "endian": "<",
+        "signed": true,
+        "row_order": "forward",
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "exp_position": "",
+        "scale": ""
+      }
+    ],
+    "48": [
+      {
+        "family": "packed",
+        "offset": 30,
+        "stride": 4,
+        "endian": "<",
+        "signed": true,
+        "row_order": "forward",
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "exp_position": "high",
+        "scale": "power"
+      },
+      {
+        "family": "packed",
+        "offset": 30,
+        "stride": 4,
+        "endian": "<",
+        "signed": true,
+        "row_order": "forward",
+        "axes": [
+          0,
+          1,
+          2
+        ],
+        "exp_position": "high",
+        "scale": "2"
+      }
+    ]
+  },
+  "decimal_divisor_and_rounding": [
+    [
+      256,
+      "half-away"
+    ]
+  ],
+  "auxiliary_field_matches": {
+    "5": [
+      [
+        18,
+        "<H"
+      ]
+    ],
+    "6": [
+      [
+        20,
+        "<H"
+      ]
+    ],
+    "7": [
+      [
+        23,
+        "B"
+      ]
+    ]
+  },
+  "tag_bytes_per_file": {
+    "sample-01.bin": [
+      50
+    ],
+    "sample-02.bin": [
+      50
+    ],
+    "sample-03.bin": [
+      50
+    ],
+    "sample-04.bin": [
+      50
+    ],
+    "sample-05.bin": [
+      48
+    ],
+    "sample-06.bin": [
+      48
+    ],
+    "sample-07.bin": [
+      50
+    ],
+    "sample-08.bin": [
+      48
+    ],
+    "sample-09.bin": [
+      50
+    ]
+  },
+  "exponents_all_exported_packed_rows": {
+    "2": 914994
+  },
+  "aux_field_ranges_all_frames": [
+    [
+      0,
+      863
+    ],
+    [
+      0,
+      287
+    ],
+    [
+      0,
+      189
+    ]
+  ]
+}

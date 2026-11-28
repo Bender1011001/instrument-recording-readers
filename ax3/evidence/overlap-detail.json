@@ -1,0 +1,82 @@
+{
+  "P2-21704": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P3-32784": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P4-31447": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P5-32973": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P6-32798": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P7-21629": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "P8-32610": {
+    "shared_payload_records": 5,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": [
+      "H1"
+    ]
+  },
+  "P11-32816": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "Oxford-small": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "Oxford-start": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "Oxford-middle": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "Oxford-end": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  },
+  "GGIR-sample": {
+    "shared_payload_records": 0,
+    "shared_whole_packets": 0,
+    "shared_payload_and_calendar": 0,
+    "earlier_ids": []
+  }
+}

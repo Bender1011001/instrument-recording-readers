@@ -1,0 +1,87 @@
+{
+  "locked_utc": "2026-11-28T05:36:33.240454+00:00",
+  "protocol_sha256": "73af4645da0a7a7e4bb32890be38428347cf9fffed75023b68f3b2894d7c7659",
+  "dataset": "https://data.mendeley.com/datasets/5rrxw7y5bj/1",
+  "files": [
+    {
+      "id": "P2-21704",
+      "group": "Manchester",
+      "participant": "P2",
+      "site": "right wrist",
+      "path": "P2/21704_0000000000.cwa",
+      "bytes": 1009664,
+      "sha256": "a3b6b0b0534cc8e87107ec34d66616b0094cca42f121be4729378bc422c7e9ff",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/e64382e6-c7bf-4924-a6d3-c873684acfbb/file_downloaded"
+    },
+    {
+      "id": "P3-32784",
+      "group": "Manchester",
+      "participant": "P3",
+      "site": "left ankle",
+      "path": "P3/32784_0000000000.cwa",
+      "bytes": 835584,
+      "sha256": "09215e5069cab3b498961fcbcbbef0c1552896340905a4cf6bd07619d55e489f",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/b2c00833-4088-4cd4-9b77-175e298976e7/file_downloaded"
+    },
+    {
+      "id": "P4-31447",
+      "group": "Manchester",
+      "participant": "P4",
+      "site": "left hip",
+      "path": "P4/31447_0000000000.cwa",
+      "bytes": 1096192,
+      "sha256": "efb4354f762d1db9a9a593b08883e21c6b7eed69de6405c598682020a5c5a233",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/d91262f2-02f7-4334-8099-69492ed579ac/file_downloaded"
+    },
+    {
+      "id": "P5-32973",
+      "group": "Manchester",
+      "participant": "P5",
+      "site": "right foot",
+      "path": "P5/32973_0000000000.cwa",
+      "bytes": 983552,
+      "sha256": "12cd7b60e66d3a2d6f571ba10d657cb35d4afba287c911e7f362761b31c5376e",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/90594a98-8fbb-42c2-be4e-1ad9dd2f15fd/file_downloaded"
+    },
+    {
+      "id": "P6-32798",
+      "group": "Manchester",
+      "participant": "P6",
+      "site": "right ankle",
+      "path": "P6/32798_0000000000.cwa",
+      "bytes": 1029120,
+      "sha256": "1f096a032d420c1217b6cbe03b74cf69fa41f06dd1bdf90c21cf5deb1242c4dc",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/1abe6618-7817-4343-a815-6fa0e4e0a8ef/file_downloaded"
+    },
+    {
+      "id": "P7-21629",
+      "group": "Manchester",
+      "participant": "P7",
+      "site": "left wrist",
+      "path": "P7/21629_0000000000.cwa",
+      "bytes": 1508864,
+      "sha256": "f69a4fb30bccaf5b94e6429528adfedae081ded247fdf066fb517422b015fe93",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/9a728d7f-921e-4763-88b5-4efcd4cb5de2/file_downloaded"
+    },
+    {
+      "id": "P8-32610",
+      "group": "Manchester",
+      "participant": "P8",
+      "site": "right hip",
+      "path": "P8/32610_0000000000.cwa",
+      "bytes": 930304,
+      "sha256": "0ff30b413ff0a8d6af0ade4ac5493995499f5ee5699cccea81f1e8da3ef2a2e5",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/0cbc555a-979a-4672-9c33-3d98fe463d86/file_downloaded"
+    },
+    {
+      "id": "P11-32816",
+      "group": "Manchester",
+      "participant": "P11",
+      "site": "left foot",
+      "path": "P11/32816_0000000000.cwa",
+      "bytes": 1473536,
+      "sha256": "96182000c19db0475c6f5ef6cdc486aac59f61b942b64afe5838eb7acb60b706",
+      "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/873b7d57-dc62-46ee-a43f-a788a787288d/file_downloaded"
+    }
+  ]
+}

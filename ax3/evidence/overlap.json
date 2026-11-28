@@ -1,0 +1,90 @@
+{
+  "utc": "2026-11-28T05:45:34.273685+00:00",
+  "files": {
+    "P2-21704": {
+      "packets": 1970,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P3-32784": {
+      "packets": 1630,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P4-31447": {
+      "packets": 2139,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P5-32973": {
+      "packets": 1919,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P6-32798": {
+      "packets": 2008,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P7-21629": {
+      "packets": 2945,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P8-32610": {
+      "packets": 1815,
+      "payload_matches_prior_work": 5,
+      "matches_earlier_in_this_selection": {}
+    },
+    "P11-32816": {
+      "packets": 2876,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "Oxford-small": {
+      "packets": 8515,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "Oxford-start": {
+      "packets": 500,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "Oxford-middle": {
+      "packets": 500,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "Oxford-end": {
+      "packets": 500,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "GGIR-sample": {
+      "packets": 145,
+      "payload_matches_prior_work": 0,
+      "matches_earlier_in_this_selection": {}
+    },
+    "short-lead": {
+      "packets": 5,
+      "payload_matches_prior_work": 5,
+      "matches_earlier_in_this_selection": {}
+    },
+    "long-lead": {
+      "packets": 5,
+      "payload_matches_prior_work": 5,
+      "matches_earlier_in_this_selection": {
+        "short-lead": 5
+      }
+    },
+    "mixed-interior": {
+      "packets": 4,
+      "payload_matches_prior_work": 3,
+      "matches_earlier_in_this_selection": {
+        "short-lead": 2,
+        "long-lead": 2
+      }
+    }
+  }
+}

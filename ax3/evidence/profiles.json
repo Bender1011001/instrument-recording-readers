@@ -1,0 +1,49 @@
+{
+  "Manchester": {
+    "packing_rate_frames": {
+      "30 @ 100 Hz": 17302
+    },
+    "packed_exponents": {
+      "2": 2076240
+    },
+    "literal_second_60_rows": 0
+  },
+  "Oxford distributed sample": {
+    "packing_rate_frames": {
+      "30 @ 100 Hz": 8515
+    },
+    "packed_exponents": {
+      "2": 1021800
+    },
+    "literal_second_60_rows": 0
+  },
+  "Oxford windows": {
+    "packing_rate_frames": {
+      "30 @ 100 Hz": 1500
+    },
+    "packed_exponents": {
+      "2": 180000
+    },
+    "literal_second_60_rows": 0
+  },
+  "GGIR distributed sample": {
+    "packing_rate_frames": {
+      "30 @ 100 Hz": 145
+    },
+    "packed_exponents": {
+      "2": 17400
+    },
+    "literal_second_60_rows": 0
+  },
+  "constructed": {
+    "packing_rate_frames": {
+      "32 @ 50 Hz": 12,
+      "30 @ 100 Hz": 2
+    },
+    "packed_exponents": {
+      "2": 239,
+      "0": 1
+    },
+    "literal_second_60_rows": 0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "comparison": "Prior comparisons on six public recordings using EDFlib through pyEDFlib 0.1.42",
+  "clock_reference": "Continuous sampling grid implied by the native start time, record duration and per-channel count",
+  "cohorts": {
+    "initial_edf": {
+      "recordings": 2,
+      "channel_samples": 1249280,
+      "missing_channels": 0,
+      "mismatched_digital": 0,
+      "mismatched_physical": 0,
+      "mismatched_grid_times": 0
+    },
+    "initial_bdf": {
+      "recordings": 2,
+      "channel_samples": 43729920,
+      "missing_channels": 0,
+      "mismatched_digital": 0,
+      "mismatched_physical": 0,
+      "mismatched_grid_times": 0
+    },
+    "reserved_bdf": {
+      "recordings": 2,
+      "channel_samples": 43663360,
+      "missing_channels": 0,
+      "mismatched_digital": 0,
+      "mismatched_physical": 0,
+      "mismatched_grid_times": 0
+    }
+  },
+  "total_channel_samples": 88642560,
+  "reserved_bdf_biosemi_example_comparison": {
+    "recordings": 2,
+    "channel_samples": 43663360,
+    "fixed_scale_mismatches": 0
+  },
+  "reader_sha256": "103810479d32fba6a9b6fe2b9d25db877fc828452b66b6048f646dd63d6d554b",
+  "models_sha256": "7c0d6c9b1af419953a2098e7a63c0161c65403e037b3739873edbb74ee12cd78",
+  "bdf_csv_sha256": "38da75aa9d4fb75d46f1388b3e24d2c64727652da9516f00dc1a1194f6cbe08b"
+}

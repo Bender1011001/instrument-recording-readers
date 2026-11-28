@@ -1,0 +1,226 @@
+{
+  "verified_before_native": true,
+  "forecast_utc": "2026-11-28T10:06:34.745737+00:00",
+  "native_started_utc": "2026-11-28T10:06:51.815379+00:00",
+  "groups": {
+    "Manchester": {
+      "files": 8,
+      "packets": 17302,
+      "instants": 2076240
+    },
+    "Oxford distributed sample": {
+      "files": 1,
+      "packets": 8515,
+      "instants": 1021800
+    },
+    "Oxford windows": {
+      "files": 3,
+      "packets": 1500,
+      "instants": 180000
+    },
+    "GGIR distributed sample": {
+      "files": 1,
+      "packets": 145,
+      "instants": 17400
+    },
+    "constructed": {
+      "files": 3,
+      "packets": 14,
+      "instants": 1083
+    }
+  },
+  "files": {
+    "P2-21704": {
+      "packets": 1970,
+      "sample_instants": 236400,
+      "a": {
+        "sha256": "98488db6dd2566aa5f756e529f15ab666e801d204fb293bf4dd5301c9907a680",
+        "bytes": 15587449
+      },
+      "b": {
+        "sha256": "e2caab9494edcac83e5f62a462e3a1c26ee445775d5c1ffa97e585e2bce269aa",
+        "bytes": 11595524
+      }
+    },
+    "P3-32784": {
+      "packets": 1630,
+      "sample_instants": 195600,
+      "a": {
+        "sha256": "70e30fd3d181cd33db90a99507f31365678afa4e6ea91b5f5943faf52dcc8f80",
+        "bytes": 12945039
+      },
+      "b": {
+        "sha256": "eefcf8ee9038d54d3173d5c7040e74392c764f02cbc602d17e57c2a2addc3e86",
+        "bytes": 9646792
+      }
+    },
+    "P4-31447": {
+      "packets": 2139,
+      "sample_instants": 256680,
+      "a": {
+        "sha256": "cef974e9c878a490ceb2a107c59f2626a0fc4714ab46b49129bdfc218c0be9c5",
+        "bytes": 17036168
+      },
+      "b": {
+        "sha256": "6e568611908ca232227198cf8320938d853a71cbd387f10d5dd451e905a0c1fb",
+        "bytes": 12594090
+      }
+    },
+    "P5-32973": {
+      "packets": 1919,
+      "sample_instants": 230280,
+      "a": {
+        "sha256": "b280e19baffcc4c0680f3b68fd03e6888df05fa6c8118891b18248c9d98b40b0",
+        "bytes": 15068834
+      },
+      "b": {
+        "sha256": "9ca4fc6b10e366166218fe8b622ed558be6ba1376e3a4e7fd05fa2b21b64b172",
+        "bytes": 11100261
+      }
+    },
+    "P6-32798": {
+      "packets": 2008,
+      "sample_instants": 240960,
+      "a": {
+        "sha256": "b27530cce4487b641102e50ebbc28d81921f6b661bedbe37be6c9e131612db5b",
+        "bytes": 15910195
+      },
+      "b": {
+        "sha256": "1c86d7e848cd45033c42c398b7f3f66a0a4688779dc72fd274b150a8f6aba241",
+        "bytes": 11709491
+      }
+    },
+    "P7-21629": {
+      "packets": 2945,
+      "sample_instants": 353400,
+      "a": {
+        "sha256": "6ce1e49a0071a37a355bb99256258c1351ef5557d6fd4cf5638fd090ba73aa4e",
+        "bytes": 23086407
+      },
+      "b": {
+        "sha256": "24fde2cba5a5d24fe112c2678805ebc0c37cf917b393cfa2bf3446f65de3a4ea",
+        "bytes": 16904330
+      }
+    },
+    "P8-32610": {
+      "packets": 1815,
+      "sample_instants": 217800,
+      "a": {
+        "sha256": "6734a6f56c9d8ba8710c3c6af280798c2e08dab91cdf2c1d6abb4a20181edcc0",
+        "bytes": 14362862
+      },
+      "b": {
+        "sha256": "f55c6235f35389dddb484abd8dedf7b145590d17513178bcf353235cb5fc3b8e",
+        "bytes": 10558816
+      }
+    },
+    "P11-32816": {
+      "packets": 2876,
+      "sample_instants": 345120,
+      "a": {
+        "sha256": "1e1221ebaa99dd89390f0636911ecc1f01391885d31afc2a8eaf70e9e65f362d",
+        "bytes": 22581986
+      },
+      "b": {
+        "sha256": "92fb8bde9427c5b4f68be305c63c4bcddf2f3bb1cfd2a9c64b8644904b2953f8",
+        "bytes": 16516247
+      }
+    },
+    "Oxford-small": {
+      "packets": 8515,
+      "sample_instants": 1021800,
+      "a": {
+        "sha256": "dbe7c571f188966ade0a7573e95bfe269844ece1bc4d88f98147d99105a2d3c8",
+        "bytes": 67485002
+      },
+      "b": {
+        "sha256": "54087d399fd75c406fd33d90e99be138e6f93dd88f1fe6c61ee10f9610e05932",
+        "bytes": 50662662
+      }
+    },
+    "Oxford-start": {
+      "packets": 500,
+      "sample_instants": 60000,
+      "a": {
+        "sha256": "9efc1b14430920929a26bd9fa08bd627637f768f598ceea2a36b8ea1902bf276",
+        "bytes": 3965830
+      },
+      "b": {
+        "sha256": "10eb31b716f761f3462bbd9befffcc6f4adbafbd2bad0b5419a0d3aa8ff54d9b",
+        "bytes": 2947079
+      }
+    },
+    "Oxford-middle": {
+      "packets": 500,
+      "sample_instants": 60000,
+      "a": {
+        "sha256": "347c700137334f7b5e2bd84952e89e1cacc9bef2161195afd11459faf289e681",
+        "bytes": 3967860
+      },
+      "b": {
+        "sha256": "a9ae6d464a7401a6b0cf22a7d3e5766bed6c4026d8e1fc3972a88ddc65376383",
+        "bytes": 2992456
+      }
+    },
+    "Oxford-end": {
+      "packets": 500,
+      "sample_instants": 60000,
+      "a": {
+        "sha256": "ffd5609913b4a45bf2a216b947fa30414818bfeecb733e1e20e2a8dc01eed221",
+        "bytes": 3947579
+      },
+      "b": {
+        "sha256": "eea4ca5362e0df0a90794f23070b81da421f902bd883892357814967a2911ef2",
+        "bytes": 2957478
+      }
+    },
+    "GGIR-sample": {
+      "packets": 145,
+      "sample_instants": 17400,
+      "a": {
+        "sha256": "00b21e910761e492a082cd2ad50497e64a99be6306f0f6b52827eb4c785530bf",
+        "bytes": 1120415
+      },
+      "b": {
+        "sha256": "2b54cc1b68417bc04dcaca6ae89aad1dce0ed867db15245613572c8f812fc2e3",
+        "bytes": 833777
+      }
+    },
+    "short-lead": {
+      "packets": 5,
+      "sample_instants": 361,
+      "a": {
+        "sha256": "1911339d9c9db38171ea7d9b65691a5e85ac4d1bc59a28095b858aeacdb3eccb",
+        "bytes": 21503
+      },
+      "b": {
+        "sha256": "927be1aa6ed304b6125fde126584c1335310849e7c4191566aeac584667ecd7b",
+        "bytes": 15989
+      }
+    },
+    "long-lead": {
+      "packets": 5,
+      "sample_instants": 361,
+      "a": {
+        "sha256": "1911339d9c9db38171ea7d9b65691a5e85ac4d1bc59a28095b858aeacdb3eccb",
+        "bytes": 21503
+      },
+      "b": {
+        "sha256": "927be1aa6ed304b6125fde126584c1335310849e7c4191566aeac584667ecd7b",
+        "bytes": 15989
+      }
+    },
+    "mixed-interior": {
+      "packets": 4,
+      "sample_instants": 361,
+      "a": {
+        "sha256": "7ead036b522baff395e2970f3512fcbca697434d32709a6640ff241458808cda",
+        "bytes": 22819
+      },
+      "b": {
+        "sha256": "060e835593f5afb8b91cfed3928a70942154e9c70105312d609d3a314b5d28d3",
+        "bytes": 16664
+      }
+    }
+  }
+}

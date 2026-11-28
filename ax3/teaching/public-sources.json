@@ -1,0 +1,19 @@
+[
+  {
+    "id": "D1",
+    "path": "Example_Files/EXAMPLE_AX3_01.cwa",
+    "source": "MRC Epidemiology Unit Wave, approximately 40 minutes of wear per publisher",
+    "bytes": 1030144,
+    "sha256": "bf5dc183f640c1985d57b1876add8f679e0f496fc0c0d4a71f4e7e16cbe38967",
+    "url": "https://raw.githubusercontent.com/MRC-Epid/Wave/38cc044f7383d8f6a0e7985aab6ce4de9200062a/Example_Files/EXAMPLE_AX3_01.cwa",
+    "provenance": "https://github.com/MRC-Epid/Wave/wiki/Examples#axivity-test-file-1"
+  },
+  {
+    "id": "D2",
+    "path": "P3/32610_0000000000.cwa",
+    "site": "right hip",
+    "bytes": 847360,
+    "sha256": "fbf0f9f93a4609e514b345b332cbf9f611227f7a49a4a880de9edcda2f9363ae",
+    "url": "https://data.mendeley.com/public-files/datasets/5rrxw7y5bj/files/9a8548c7-70ea-44d7-a05b-b9bad266c1e1/file_downloaded"
+  }
+]
