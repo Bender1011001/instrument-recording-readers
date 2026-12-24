@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 /ax3/framing-challenges.zip
+
+# Standalone reports can include local recordings.
+/*.html

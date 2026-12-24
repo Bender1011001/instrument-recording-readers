@@ -12,6 +12,8 @@ The new output directory contains two headerless CSVs in Open Movement's column 
 
 The release supports a metadata lead-in of 512, 1,024 or 2,048 bytes followed by checksum-valid 512-byte AX3 data packets in the two tested three-axis encodings. All the held-out hardware recordings used packed samples at a nominal 100 Hz. Generated inputs also tested signed 16-bit triplets and clock rates from 25 to 800 Hz. The public command checks these settings and accepts the observed unscaled auxiliary fields. The device time has no supplied timezone. The parser holds one packet at a time and validates the file before writing exports.
 
+The default export preserves file order and reports repeated or decreasing timestamps. `--json` returns counts and the first affected index. Add `--strict-time` to reject either condition and discard the incomplete export. [See sample 145](https://bender1011001.github.io/instrument-recording-readers/#AX3/0/145/physical) and [how the clock check works](../EXPLORER.md#time-and-order).
+
 If a packet's nominal start moves back by at least a second from the previous packet's end, the command identifies its byte offset. Try `python export.py example/backward-clock.cwa unused-output` to see the diagnostic. On this generated input the frozen research reader reproduced all the measurements and missed 16 timestamp strings. [Native evidence](evidence/control-scores.json) · [Full study and limitations](RESULTS.md)
 
 ## Reproduce the original comparison

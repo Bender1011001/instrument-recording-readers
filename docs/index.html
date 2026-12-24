@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect an AX3, EDF or BDF sample from its file bytes through integer decoding, timestamps and physical calibration.">
+  <title>Sample explorer · Instrument recording readers</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="viewer.css">
+  <!--capture-data-->
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap row">
+      <div class="brand">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="currentColor"/><path d="M7 18h4m0-5v10m5-16v22m5-18v14m5-10v6m0-3h3" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round"/></svg>
+        <span>Instrument <span class="extra">recording </span>readers</span>
+      </div>
+      <nav>
+        <button id="help" class="quiet" type="button">Local use</button>
+        <a href="https://github.com/Bender1011001/instrument-recording-readers" class="quiet" rel="noreferrer" target="_blank">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro row">
+      <div><h1>Sample explorer</h1><p id="intro">Trace a measurement from its stored bytes to its calibrated value.</p></div>
+      <div id="files" class="seg" role="group" aria-label="Recording format"></div>
+    </div>
+    <p id="status" role="status">Loading recording data…</p>
+    <noscript><p>Enable JavaScript to explore the samples, or use the Python commands in the repository.</p></noscript>
+    <div id="app" hidden>
+      <div class="file row">
+        <div class="file-id"><svg viewBox="0 0 20 20" class="icon" aria-hidden="true"><path d="M11 2H4v16h12V7zM11 2v5h5M7 11h6m-6 3h4"/></svg><strong id="filename"></strong><span id="source"></span></div>
+        <span id="volume"></span>
+      </div>
+      <div class="workspace">
+        <section class="plot card" aria-label="Recording">
+          <div class="plot-head row">
+            <div class="channels" id="channels" role="group" aria-label="Channel"></div>
+            <div id="units" class="seg" role="group" aria-label="Chart scale">
+              <button data-mode="physical" aria-pressed="true">Physical</button>
+              <button data-mode="digital" aria-pressed="false">Counts</button>
+            </div>
+          </div>
+          <div class="caption row"><span class="trace-key"><span class="swatch"></span><span id="signal"></span></span><span id="signal-value" class="mono"></span></div>
+          <div id="graphs">
+            <div class="graph" id="wave" aria-hidden="true"></div>
+            <div class="caption row"><span class="trace-key"><span class="swatch time-color"></span>Device time</span><span id="clock-legend"></span></div>
+            <div class="graph" id="clock" aria-hidden="true"></div>
+          </div>
+          <div class="scrub">
+            <label for="cursor">Sample index</label>
+            <input id="cursor" type="range" min="0" max="159" value="0">
+            <output id="cursor-value" for="cursor"></output>
+          </div>
+          <div class="stops" id="stops" role="group" aria-label="Interesting samples"></div>
+        </section>
+        <section class="card reader" aria-label="Selected sample">
+          <div class="read-head row">
+            <h2>Sample <span id="number"></span></h2>
+            <div class="step">
+              <button type="button" id="prev" aria-label="Previous sample"><svg viewBox="0 0 20 20"><path d="m12 5-5 5 5 5"/></svg></button>
+              <button type="button" id="next" aria-label="Next sample"><svg viewBox="0 0 20 20"><path d="m8 5 5 5-5 5"/></svg></button>
+            </div>
+          </div>
+          <div class="read-value">
+            <div id="headline"><strong id="measurement"></strong><span id="unit"></span></div>
+            <div class="timestamp"><time id="stamp"></time><span id="step"></span></div>
+          </div>
+          <div class="decoded">
+            <div class="row"><h3>Stored bytes</h3><span id="address" class="mono"></span></div>
+            <div id="bytes"></div>
+            <div id="bits" aria-label="Most significant bit first"></div>
+            <p id="layout"></p>
+            <div id="math"></div>
+            <div class="note" id="note"></div>
+          </div>
+          <div class="actions">
+            <button id="copy" type="button"><svg viewBox="0 0 20 20"><path d="M7 7h9v10H7zM4 13H3V3h9v1"/></svg><span id="copy-label">Copy link</span></button>
+            <button id="save" type="button"><svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Sample JSON</button>
+          </div>
+          <div class="sr" id="notice" role="status"></div>
+        </section>
+      </div>
+      <footer>
+        <span id="foot"></span>
+        <details id="details">
+          <summary>How to read this view</summary>
+          <p>Drag on a chart or use the sample slider and its arrow keys. The horizontal axis follows the file in zero-based sample order, even if the clock jumps. Device time shows elapsed seconds from the first visible sample. No timezone is assumed.</p>
+          <p>Bytes are listed in file order. Bits are shown with the most significant bit first. The reading is rounded for display. Sample JSON retains the original export text, byte offset and time step. Digital counts use a signed representation.</p>
+          <p id="explain"></p>
+        </details>
+      </footer>
+    </div>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <form method="dialog"><button aria-label="Close" class="quiet">×</button></form>
+    <h2 id="guide-title">Inspect a local recording</h2>
+    <p>In a checkout of the <a href="https://github.com/Bender1011001/instrument-recording-readers#try-the-sample-explorer" rel="noreferrer" target="_blank">reader project</a>, run Python 3.11 or newer. This example uses the included BDF file.</p>
+    <pre>python explore.py --input edf-bdf/example/calibration.bdf --output view.html</pre>
+    <p>Open <code>view.html</code> in a browser. To inspect your own file, replace the input path. Use <code>--channel 0 --start 0 --count 160</code> to choose a window. The report opens offline.</p>
+    <p class="privacy">The report contains the file name, channel labels, timestamps, bytes and measurements in the selected window. Keep it private for personal recordings.</p>
+  </dialog>
+</body>
+</html>

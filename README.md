@@ -2,6 +2,24 @@
 
 Read Axivity AX3, EDF and BioSemi BDF files in Python 3.11+ with the standard library. The readers preserve the original digital values alongside calibrated measurements, so you can trace a surprising sample back to the recording.
 
+## Try the sample explorer
+
+**[Open the viewer in your browser](https://bender1011001.github.io/instrument-recording-readers/)** · [Go to a signed 24-bit value](https://bender1011001.github.io/instrument-recording-readers/#BDF/0/0/physical)
+
+The AX3 example matches its reference CSVs byte for byte, yet the clock goes backward 15 times. Select sample **145**. The bytes at offset **5,666** store X as 11 with a multiplier of 2, giving 22 counts or **0.085938 g**. The timestamp is 36 ms earlier than sample 144. The viewer keeps samples in file order so the jump stays visible.
+
+[![AX3 waveform, clock reversal and bit layout for sample 145](sample-explorer.png)](https://bender1011001.github.io/instrument-recording-readers/)
+
+Switch to EDF or BDF to inspect signed integers, calibration endpoints and different sample rates. All three recordings in the browser are generated. [How to check a sample](EXPLORER.md)
+
+### Open a recording locally
+
+```sh
+python explore.py --input edf-bdf/example/calibration.bdf --channel 0 --output view.html
+```
+
+Open `view.html` offline. The report embeds a window of data, including timestamps and the filename. Keep it private for personal recordings. Omit `--input` and `--channel` to build a portable copy of all three examples.
+
 ## Try two generated recordings
 
 From the repository root, export a 160-row accelerometer recording into a new directory and print five samples from a BDF channel.
@@ -24,6 +42,8 @@ Look in `my-ax3-export/integer.csv` for axes `11, -13, 17` followed by `22, -26,
 ```sh
 python verify.py
 python verify.py --json
+python explore.py --check --json
+python -m unittest test_explore
 ```
 
 [The checker](verify.py) compares the saved program and prediction hashes, checks per-file counts and both AX3 export hashes, and sums the EDF/BDF cohorts. It reports constructed cases separately. It uses the original Windows line endings for the recorded hash of `edf-bdf/models.json`. The check needs no downloads and does not rerun the original exporters.
@@ -32,7 +52,7 @@ python verify.py --json
 
 An AI investigator inferred the packet format from nine anonymous binary files and paired exports. Predictions were saved before Open Movement's exporter ran on the held-out inputs. Both CSV exports matched byte for byte on all 13 real-data files. Three of those files are windows of one Oxford recording.
 
-A separate two-second backward clock jump exposed 16 timestamp differences in the frozen reader. The public command refuses that example and reports the offset. [Study and limitations](ax3/RESULTS.md) · [Reproduce the native comparison](ax3/README.md#reproduce-the-original-comparison) · [Sources and attribution](ax3/README.md#data-and-software-sources)
+A separate two-second backward clock jump exposed 16 timestamp differences in the frozen reader. The public command refuses that example and reports the offset. For smaller reversals and repeated timestamps, add `--strict-time` to the [AX3 export](ax3/README.md). [Study and limitations](ax3/RESULTS.md) · [Reproduce the native comparison](ax3/README.md#reproduce-the-original-comparison) · [Sources and attribution](ax3/README.md#data-and-software-sources)
 
 Related tools cover [edited logic captures](https://github.com/Bender1011001/logic-capture-tools) and [duplicate WFDB channel names](https://github.com/Bender1011001/wfdb-label-repair).
 
